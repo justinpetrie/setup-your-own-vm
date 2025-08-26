@@ -1,4 +1,4 @@
-<u>Reflection - VM1 Installation*</u>
+<u>Reflection - VM1 Installation</u>
 
 **What OS is your VM running?**
 Ubuntu 24.04 LTS (Noble Numbat) (ARM 64-bit)
